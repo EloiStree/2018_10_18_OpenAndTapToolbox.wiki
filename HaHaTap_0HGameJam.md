@@ -4,6 +4,7 @@ https://github.com/SpeechlessVoice/OpenAndTapToolbox/tree/0HGameJam
 Download Zip:
 - [Zip (Window)](https://github.com/SpeechlessVoice/OpenAndTapToolbox/blob/0HGameJam/2018_10_28_0HGAMEJAM.zip)
 - [APK (Android)](https://github.com/SpeechlessVoice/OpenAndTapToolbox/blob/0HGameJam/2018_10_28_HaHaTap.apk)
+- [Web Version](https://jamscenter.itch.io/ha-ha-tap)
 
 Video: 
 [![Video of Ha Ha Tap](https://img.youtube.com/vi/V4cRMCnBdMU/maxresdefault.jpg)](https://youtu.be/V4cRMCnBdMU)
