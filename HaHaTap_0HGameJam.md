@@ -11,6 +11,6 @@ Video:
 # Bug to correct
 - [ ] Some Combo are not in the list
 - [ ] Some reserve combo are in the list
-- [ ] Keyboard is displaying the wrong visuel
+- [ ] Keyboard is displaying the wrong visual
 - [ ] With no tutorial make debug button weird for users
 -...
