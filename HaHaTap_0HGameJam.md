@@ -12,5 +12,5 @@ Video:
 - [ ] Some Combo are not in the list
 - [ ] Some reserve combo are in the list
 - [ ] Keyboard is displaying the wrong visuel
-- [ ]With no tutorial button are weird for newbies
+- [ ] With no tutorial make debug button weird for users
 -...
