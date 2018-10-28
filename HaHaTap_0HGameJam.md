@@ -9,7 +9,8 @@ Video:
 [![Video of Ha Ha Tap](https://img.youtube.com/vi/V4cRMCnBdMU/maxresdefault.jpg)](https://youtu.be/V4cRMCnBdMU)
 
 # Bug to correct
-- Some Combo are not in the list
-- Some reserve combo are in the list
-- Keyboard is displaying the wrong visuel
-- With no tutorial button are weird for newbies
+- [ ] Some Combo are not in the list
+- [ ] Some reserve combo are in the list
+- [ ] Keyboard is displaying the wrong visuel
+- [ ]With no tutorial button are weird for newbies
+-...
